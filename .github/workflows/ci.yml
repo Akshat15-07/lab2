@@ -1,4 +1,4 @@
-```yaml name=.github/workflows/ci.yml url=https://github.com/Akshat15-07/lab2/blob/main/.github/workflows/ci.yml
+
 name: GitHub Actions CI
 
 on:
@@ -19,5 +19,5 @@ jobs:
           node-version: 20
          
 
-Then commit the workflow change and rerun the job.
+
 
